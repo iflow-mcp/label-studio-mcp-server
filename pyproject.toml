@@ -1,5 +1,5 @@
 [project]
-name = "label-studio-mcp"
+name = "iflow-mcp_label-studio-mcp"
 version = "0.1.0"
 description = "A Model Context Protocol (MCP) server for Label Studio"
 authors = [
